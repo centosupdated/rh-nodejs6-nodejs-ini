@@ -4,7 +4,7 @@
 
 Name:       %{?scl_prefix}nodejs-ini
 Version:    1.3.4
-Release:    2%{?dist}
+Release:    3%{?dist}
 Summary:    An INI parser/serializer for node.js
 License:    ISC
 URL:        https://github.com/isaacs/proto-list
@@ -38,6 +38,9 @@ cp -p ini.js package.json %{buildroot}%{nodejs_sitelib}/ini
 %doc README.md LICENSE
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.3.4-3
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Thu Jun 09 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.3.4-2
 - Resolves: rhbz#1334856 , fixes wrong license
 
